@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:45:58.636Z",
+  "updated": "2026-12-28T19:42:28.690Z",
   "services": [
     {
       "id": "site",
@@ -26,27 +26,27 @@
     "site": {
       "up": true,
       "status": 200,
-      "ms": 83
+      "ms": 801
     },
     "registry-api": {
       "up": true,
       "status": 401,
-      "ms": 73
+      "ms": 2036
     },
     "mcp": {
       "up": true,
       "status": 200,
-      "ms": 89
+      "ms": 1118
     },
     "reference": {
       "up": true,
       "status": 200,
-      "ms": 964
+      "ms": 981
     },
     "docs": {
       "up": true,
       "status": 200,
-      "ms": 2066
+      "ms": 514
     }
   },
   "months": [
@@ -54,23 +54,23 @@
       "month": "2026-12",
       "services": {
         "site": {
-          "windows": 847,
+          "windows": 858,
           "uptime": 100
         },
         "registry-api": {
-          "windows": 847,
+          "windows": 858,
           "uptime": 100
         },
         "mcp": {
-          "windows": 847,
+          "windows": 858,
           "uptime": 100
         },
         "reference": {
-          "windows": 847,
+          "windows": 858,
           "uptime": 100
         },
         "docs": {
-          "windows": 847,
+          "windows": 858,
           "uptime": 100
         }
       }
